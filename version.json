@@ -1,7 +1,10 @@
 {
-  "version": "1.0.5",
-  "release_date": "2026-12-21",
-  "changelog": "Cập nhật phiên bản v1.0.5",
+  "version": "1.0.6",
+  "release_date": "2026-12-22",
+  "changelog": "Cập nhật phiên bản v1.0.6",
   "update_url": "https://raw.githubusercontent.com/fccpham/tiktok-aio-update/main/version.json",
-  "download_url": "https://raw.githubusercontent.com/fccpham/tiktok-aio-update/main/tiktok_all_in_one_v1.0.5.zip"
+  "download_url": "https://raw.githubusercontent.com/fccpham/tiktok-aio-update/main/tiktok_all_in_one_v1.0.6.zip",
+  "sha256": "b162f52442775ec9f50b3b54e5fd63009931f7b76172de0a442f66757728898a",
+  "size": 1067116,
+  "signature": "o0Bk-iREC-gQ9s2hQqCSxC-VYE6KbALoTjXZh0syGeiW560DPfqIngyuh6PdW0djGf-06rizp_u0WLWQNWZzAw"
 }
